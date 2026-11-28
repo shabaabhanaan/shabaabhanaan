@@ -130,7 +130,6 @@ Full-stack spatial mapping system integrating live real-time computer vision ide
 <br/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shabaabhanaan&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=9CA3AF&border_color=1F2937" height="165"/>
-<img src="https://github-profile-trophy.vercel.app/?username=shabaabhanaan&theme=algolia&no-frame=true&column=4&margin-w=8&margin-h=8" height="165"/>
 
 </div>
 
@@ -139,7 +138,7 @@ Full-stack spatial mapping system integrating live real-time computer vision ide
 ## 📈 Contribution Graph
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shabaabhanaan&bg_color=0D1117&color=9CA3AF&line=38BDF8&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shabaabhanaan&bg_color=0D1117&color=9CA3AF&line=38BDF8&point=ffffff&area=true&hide_border=true" width="100%"/>
 </div>
 
 <br/>
