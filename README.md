@@ -124,7 +124,7 @@ Full-stack spatial mapping system integrating live real-time computer vision ide
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shabaabhanaan&show_icons=true&bg_color=0D1117&title_color=38BDF8&text_color=9CA3AF&icon_color=38BDF8&border_color=1F2937&include_all_commits=true&count_private=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=shabaabhanaan&show_icons=true&bg_color=0D1117&title_color=38BDF8&text_color=9CA3AF&icon_color=38BDF8&border_color=1F2937&count_private=true" height="170"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=shabaabhanaan&background=0D1117&border=1F2937&stroke=38BDF8&ring=38BDF8&fire=38BDF8&currStreakNum=ffffff&currStreakLabel=9CA3AF&sideNums=ffffff&sideLabels=9CA3AF&dates=9CA3AF" height="170"/>
 
 <br/>
